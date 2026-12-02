@@ -730,14 +730,14 @@
     "servico"
    ],
    "pessoas": [
-    "fernanda-g-d-pinheiro",
+    "fernanda-pinheiro",
     "marcelino-camara"
    ],
    "unidades": [
     "ppgq"
    ],
    "titulo": "Sala 45-B",
-   "resumo": "Secretaria da Pós-graduação em Química · Fernanda G. D. Pinheiro, Marcelino Câmara"
+   "resumo": "Secretaria da Pós-graduação em Química · Fernanda Pinheiro, Marcelino Câmara"
   },
   {
    "id": "45-C",
@@ -747,14 +747,14 @@
     "servico"
    ],
    "pessoas": [
-    "lucas-f-de-campos",
-    "marco-a-l-de-miranda"
+    "lucas-campos",
+    "marco-a-l-miranda"
    ],
    "unidades": [
     "secretaria-do-departamento-de-quimica"
    ],
    "titulo": "Sala 45-C",
-   "resumo": "Secretaria do Departamento de Química · Lucas F. de Campos, Marco A. L. de Miranda"
+   "resumo": "Secretaria do Departamento de Química · Lucas Campos, Marco A. L. Miranda"
   },
   {
    "id": "45-D",
@@ -1651,7 +1651,7 @@
    "area": "Química Analítica",
    "sala": "16",
    "email": "andrea.oliveira@ufpr.br",
-   "lattes": "https://lattes.cnpq.br/4654484364970262",
+   "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/4654484364970262",
    "coordena": [
     "labpam"
    ]
@@ -1703,7 +1703,7 @@
    "area": "Química Orgânica",
    "sala": "23",
    "email": "andernmr@ufpr.br",
-   "lattes": "https://lattes.cnpq.br/0924773081596557"
+   "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/0924773081596557"
   },
   {
    "id": "clarice-dias-britto-do-amaral",
@@ -1712,7 +1712,7 @@
    "area": "Química Analítica",
    "sala": "23",
    "email": "clariceamaral@ufpr.br",
-   "lattes": "https://lattes.cnpq.br/5612247812337113",
+   "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/5612247812337113",
    "coordena": [
     "laesb"
    ]
@@ -1811,7 +1811,7 @@
    "area": "Química Analítica",
    "sala": "34",
    "email": "denio.souto@ufpr.br",
-   "lattes": "https://lattes.cnpq.br/0601403644789424",
+   "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/0601403644789424",
    "coordena": [
     "laesb"
    ]
@@ -1845,7 +1845,7 @@
    "area": "Química Analítica",
    "sala": "37",
    "email": "brunojose@ufpr.br",
-   "lattes": "https://lattes.cnpq.br/6550581465780888",
+   "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/6550581465780888",
    "coordena": [
     "crome"
    ]
@@ -1925,8 +1925,8 @@
    ]
   },
   {
-   "id": "fernanda-g-d-pinheiro",
-   "nome": "Fernanda G. D. Pinheiro",
+   "id": "fernanda-pinheiro",
+   "nome": "Fernanda Pinheiro",
    "cargo": "Técnica",
    "area": "Secretaria da Pós-Graduação",
    "sala": "45-B"
@@ -1939,15 +1939,15 @@
    "sala": "45-B"
   },
   {
-   "id": "lucas-f-de-campos",
-   "nome": "Lucas F. de Campos",
+   "id": "lucas-campos",
+   "nome": "Lucas Campos",
    "cargo": "Técnico",
    "area": "Secretaria da Graduação",
    "sala": "45-C"
   },
   {
-   "id": "marco-a-l-de-miranda",
-   "nome": "Marco A. L. de Miranda",
+   "id": "marco-a-l-miranda",
+   "nome": "Marco A. L. Miranda",
    "cargo": "Técnico",
    "area": "Secretaria da Graduação",
    "sala": "45-C"
@@ -1959,7 +1959,7 @@
    "area": "Química Orgânica",
    "sala": "50",
    "email": "claudiney.cordeiro@ufpr.br",
-   "lattes": "https://lattes.cnpq.br/6924278564981100",
+   "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/6924278564981100",
    "coordena": [
     "lqo",
     "kolbe"
@@ -1994,7 +1994,7 @@
    "area": "Química Orgânica",
    "sala": "54",
    "email": "carolinedoca@ufpr.br",
-   "lattes": "https://lattes.cnpq.br/7233778164985994",
+   "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/7233778164985994",
    "coordena": [
     "lapoca"
    ]
@@ -2018,7 +2018,7 @@
    "area": "Química Orgânica",
    "sala": "57",
    "email": "noronha@ufpr.br",
-   "lattes": "https://lattes.cnpq.br/8041834010315273",
+   "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/8041834010315273",
    "coordena": [
     "lapneq"
    ]
@@ -2038,7 +2038,7 @@
    "area": "Química Orgânica",
    "sala": "67",
    "email": "lordello@ufpr.br",
-   "lattes": "https://lattes.cnpq.br/0187329084887740"
+   "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/0187329084887740"
   },
   {
    "id": "flavio-m-matsumoto",
@@ -2107,7 +2107,7 @@
    "area": "Ensino de Química",
    "sala": "75",
    "email": "camilasilveira@ufpr.br",
-   "lattes": "https://lattes.cnpq.br/2545977009055473"
+   "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/2545977009055473"
   },
   {
    "id": "roberto-dalmo-varallo-lima-de-oliveira",
@@ -2171,7 +2171,7 @@
    "area": "Química Inorgânica",
    "sala": "95",
    "email": "aldozarbin@ufpr.br",
-   "lattes": "https://lattes.cnpq.br/4008495434236758",
+   "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/4008495434236758",
    "coordena": [
     "laboratorio-de-difracao-de-raio-x-e-raman",
     "afm"
