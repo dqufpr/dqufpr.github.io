@@ -109,7 +109,7 @@ O passo a passo completo, com os casos comuns, os avisos do script e um checklis
 - `dados/planta-areas.json` lista as áreas clicáveis: `{"local": "45-B", "pontos": [[x, y], …], "rotulo": [x, y]}`. As coordenadas são as do desenho de `planta-base.svg` (`viewBox` `480 600 6460 2760`). A planta publicada usa um `viewBox` maior, `300 470 6810 3050` (`VIEWBOX` em `gerar_mapa.py`), com folga para as entradas e o fundo do 1º andar.
 - **Andares:** a faixa de baixo do desenho (abaixo de `CORTE_Y = 2560`) é o 1º andar. Na tela, ela sobe 933,11 unidades e fica sobre o térreo desfocado.
 - **Entradas, rampas e escadas:** a posição e a descrição estão em `ENTRADAS` e `ACESSOS`, no `dados/gerar_mapa.py` do repositório privado.
-- **Prévias de compartilhamento:** sempre que a planta ou os locais mudarem, rode `node scripts/gerar_compartilhamento.js` (na pasta `mapa/`). O GitHub Actions também roda o script quando há mudança no `main`.
+- **Prévias de compartilhamento:** sempre que a planta ou os locais mudarem, rode `node scripts/gerar_compartilhamento.js` (na pasta `mapa/`). O GitHub Actions também roda o script quando há mudança no `page`.
 - Se uma sala mudar de número, troque o `local` da área correspondente. Uma sala pode ter mais de uma área (ex.: a 48).
 
 ## Endereços da planta

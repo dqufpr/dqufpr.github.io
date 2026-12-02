@@ -1,10 +1,10 @@
 # Prévias de link do Mapa Digital: refaz mapa/img/compartilhar/*.jpg, mapa/l/*.html e a capa (mapa/img/capa.jpg)
-# sempre que os locais, a planta ou o visual mudarem no main, e publica o resultado.
+# sempre que os locais, a planta ou o visual mudarem no page, e publica o resultado.
 name: Prévias de compartilhamento do Mapa
 
 on:
   push:
-    branches: [main]
+    branches: [page]
     paths:
       - mapa/dados/locais.json
       - mapa/index.html

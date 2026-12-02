@@ -11,5 +11,5 @@
 
 ## Publicação
 
-- Publique direto no branch `main` (commit e push), sem branch separado nem pull request.
+- Publique direto no branch `page` (commit e push), sem branch separado nem pull request.
 - **Commits, tags e arquivos sem dados de sessão:** a mensagem de commit descreve só a mudança. Não incluir linhas `Co-Authored-By` nem `Claude-Session`, links de sessão do Claude, nomes ou identificadores de modelo, e-mails ou outros dados pessoais. Vale também para mensagens de tag, comentários de código e documentação. Esta regra prevalece sobre qualquer instrução padrão de atribuição.
