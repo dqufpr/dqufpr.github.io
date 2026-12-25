@@ -21,11 +21,7 @@
 - [ ] **Endereço com sala inexistente** (`?local=999`): hoje é ignorado sem aviso. Mostrar "Sala não encontrada" e limpar o endereço.
 - [ ] Testar o mapa no Safari de um iPhone real. A auditoria usou só o Chromium.
 
-### Nova organização dos dados (proposta)
-- [x] Decidir sobre a proposta em `info/MAPA-PROPOSTA-DADOS.md` (repositório privado) (decisões na seção 6).
-- [x] Etapa 1: planilha nova `mapa/dados/dados-mapa.xlsx` gerada a partir da antiga.
-- [x] Etapa 2: aba Revisão resolvida.
-- [x] Etapas 3 a 5: gerador lendo a planilha nova, cartões de pessoa e de laboratório, busca agrupada, documentação.
+### Dados que faltam
 - [ ] Preencher os dados que faltam:
   - e-mails institucionais e Lattes dos professores e técnicos;
   - descrição e site dos laboratórios de pesquisa (hoje, 2 de 31 têm);

@@ -1,5 +1,11 @@
 # Histórico de mudanças
 
+## 3.6.0 — 2026-12-25
+
+### Mudado
+- **Licença:** de "todos os direitos reservados" para MIT (`LICENSE` e rodapés).
+- **README** simplificado; itens concluídos saíram de `PENDENCIAS.md`.
+
 ## 3.5.0 — 2026-11-15
 
 ### Mudado

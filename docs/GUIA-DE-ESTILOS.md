@@ -393,7 +393,7 @@ Disponíveis: `map`, `pin`, `flask`, `building`, `mail`, `arrow-right`, `externa
 Três colunas no desktop (institucional · Serviços · Projeto), duas no tablet, uma no celular. Fundo `--footer-bg` nos dois temas.
 
 - **Marca:** a mesma do cabeçalho (logo quadrado + nome), em `<p class="brand brand--rodape">`, sem link. No rodapé o nome aparece em todos os tamanhos.
-- **Linha final** (`.footer-bottom`): `© <ano> · Todos os direitos reservados.` (o ano é atualizado por `app.js` em `[data-year]`) e o crédito `Representação Discente · PPGQ · UFPR`.
+- **Linha final** (`.footer-bottom`): `© <ano> · Licença MIT.` (o ano é atualizado por `app.js` em `[data-year]`) e o crédito `Representação Discente · PPGQ · UFPR`.
 - **Aviso legal** (`.footer-aviso`), por último: o site é mantido por estudantes, não tem vínculo institucional com a UFPR e não é canal oficial. Mantenha o mesmo texto em todas as páginas e módulos.
 
 ## 16. Acessibilidade
