@@ -40,4 +40,6 @@ Abra <http://localhost:8000>.
 
 [MIT](LICENSE): uso, cópia e modificação livres, mantendo o aviso de autoria.
 
-A licença não abrange a fonte Roboto ([SIL OFL 1.1](fonts/License.txt)), as marcas de terceiros (UFPR, WhatsApp, Instagram) nem os dados pessoais exibidos no mapa, que servem apenas para orientação no departamento.
+A licença não abrange a fonte Roboto ([SIL OFL 1.1](fonts/License.txt)), os ícones do Lucide e do Feather ([ISC e MIT](img/icons/LICENSE.txt)), as marcas de terceiros (UFPR, logotipo do Departamento de Química, WhatsApp e Instagram).
+
+Os nomes, links do Lattes e e-mails institucionais exibidos no mapa são informações públicas de servidores, também divulgadas em páginas do departamento.

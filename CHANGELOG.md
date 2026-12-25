@@ -4,6 +4,7 @@
 
 ### Mudado
 - **Licença:** de "todos os direitos reservados" para MIT (`LICENSE` e rodapés).
+- **Créditos de terceiros:** licença dos ícones (`img/icons/LICENSE.txt`) e aviso de copyright da Roboto.
 - **README** simplificado; itens concluídos saíram de `PENDENCIAS.md`.
 
 ## 3.5.0 — 2026-11-15
